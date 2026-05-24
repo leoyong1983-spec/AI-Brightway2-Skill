@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Brightway2"
+  short_description: "Script-first Brightway2 LCA control with reproducible evidence."
+  default_prompt: "Use $ai-brightway2-skill to set up and verify a reproducible Brightway2 calculation workflow."
+
+policy:
+  allow_implicit_invocation: true

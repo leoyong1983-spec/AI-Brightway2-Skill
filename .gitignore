@@ -1,0 +1,6 @@
+envs/
+downloads/
+__pycache__/
+*.pyc
+outputs/
+evidence/
